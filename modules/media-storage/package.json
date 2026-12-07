@@ -100,7 +100,7 @@
     "@toolbox/vitest-config": "workspace:*",
     "@types/node": "24.13.4",
     "eslint": "^10.10.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "7.0.2",
     "vitest": "^5.0.0"
   },
